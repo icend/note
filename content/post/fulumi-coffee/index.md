@@ -3,7 +3,7 @@ title: "Fulumi Coffee"
 description: 
 slug: 
 date: 2026-11-24T02:00:45+08:00
-image: 
+image: coffee.jfif
 categories: 
   - fulumiEnglish
 tags: 

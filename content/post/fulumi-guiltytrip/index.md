@@ -3,7 +3,7 @@ title: "Fulumi Guiltytrip"
 description: 
 slug: 
 date: 2026-11-24T02:00:32+08:00
-image: 
+image: guilttrip.jfif
 categories: 
   - fulumiEnglish
 tags: 
