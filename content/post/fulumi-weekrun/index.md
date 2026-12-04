@@ -5,7 +5,7 @@ slug:
 date: 2026-11-26T02:03:15+08:00
 image: run.jfif
 categories: 
-  - 
+  - fulumiEnglish
 tags: 
   - 
 #  - 多个tag另起一行（category同理）
